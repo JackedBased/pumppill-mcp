@@ -3,6 +3,8 @@
 </p>
 
 # PumpPill MCP server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-jackedbased-pumppill-mcp-e171db6f/badge.svg)](https://www.tensorblock.co/mcp/servers/github-jackedbased-pumppill-mcp-e171db6f)
+
 
 Token intelligence for **Robinhood Chain** (chainId 4663) and **Solana**, and **agentic trading**
 on Robinhood Chain, served as a hosted [Model Context Protocol](https://modelcontextprotocol.io) server.
